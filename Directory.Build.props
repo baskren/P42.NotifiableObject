@@ -4,9 +4,7 @@
 
     <RootNamespace>P42.NotifiableObject</RootNamespace>
     <NoWarn>Uno0001;VSX1000;CA1416</NoWarn>
-
-    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-
+    
 	<!--
 	Force all projects of this folder to use a different output
 	path to avoid intermediate output collisions
@@ -23,14 +21,14 @@
     <DebugType>portable</DebugType>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Authors>Ben Askren</Authors>
-    <Company>4nd Parallel</Company>
+    <Company>42nd Parallel</Company>
     <Description>.NET base classes that implement notifiable properties</Description>
     <Copyright>2023 42nd Parallel, LLC</Copyright>
     <PackageProjectUrl>https://github.com/baskren/P42.NotifiableObject</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/baskren/P42.NotifiableObject</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageReleaseNotes>Initial Release</PackageReleaseNotes>
+    <PackageReleaseNotes>.net11 release</PackageReleaseNotes>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>P42.icon.png</PackageIcon>
 
