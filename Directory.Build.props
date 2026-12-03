@@ -23,7 +23,7 @@
     <Authors>Ben Askren</Authors>
     <Company>42nd Parallel</Company>
     <Description>.NET base classes that implement notifiable properties</Description>
-    <Copyright>2023 42nd Parallel, LLC</Copyright>
+    <Copyright>2023-2026 42nd Parallel, LLC</Copyright>
     <PackageProjectUrl>https://github.com/baskren/P42.NotifiableObject</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/baskren/P42.NotifiableObject</RepositoryUrl>
